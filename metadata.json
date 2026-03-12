@@ -1,0 +1,5 @@
+{
+  "name": "EduSmart AI",
+  "description": "AI-powered mobile application for education.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
